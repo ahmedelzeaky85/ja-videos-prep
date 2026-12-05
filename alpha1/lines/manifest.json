@@ -1,0 +1,120 @@
+{
+ "level": "p",
+ "day": -2,
+ "count": 14,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "alpha1-line001.mp3",
+   "sentence_id": "ja-alpha1-s01",
+   "ja": "あ い う え お · あい",
+   "ar": "الخمس حركات الأساسية: أ، إي، أو، إيه، أو. あい معناها حب",
+   "bytes": 7872
+  },
+  {
+   "line": 2,
+   "file": "alpha1-line002.mp3",
+   "sentence_id": "ja-alpha1-s02",
+   "ja": "か き く け こ · かお",
+   "ar": "الصف التاني: كا، كي، كو، كيه، كو. かお معناها وش",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "alpha1-line003.mp3",
+   "sentence_id": "ja-alpha1-s03",
+   "ja": "さ し す せ そ · すし",
+   "ar": "سا، شي، سو، سيه، سو. すし معناها سوشي",
+   "bytes": 10176
+  },
+  {
+   "line": 4,
+   "file": "alpha1-line004.mp3",
+   "sentence_id": "ja-alpha1-s04",
+   "ja": "た ち つ て と · たこ",
+   "ar": "تا، تشي، تسو، تيه، تو. たこ معناها أخطبوط",
+   "bytes": 9792
+  },
+  {
+   "line": 5,
+   "file": "alpha1-line005.mp3",
+   "sentence_id": "ja-alpha1-s05",
+   "ja": "な に ぬ ね の · ねこ",
+   "ar": "نا، ني، نو، نيه، نو. ねこ معناها قطة",
+   "bytes": 10176
+  },
+  {
+   "line": 6,
+   "file": "alpha1-line006.mp3",
+   "sentence_id": "ja-alpha1-s06",
+   "ja": "は ひ ふ へ ほ · はな",
+   "ar": "ها، هي، فو، هيه، هو. はな معناها وردة",
+   "bytes": 9984
+  },
+  {
+   "line": 7,
+   "file": "alpha1-line007.mp3",
+   "sentence_id": "ja-alpha1-s07",
+   "ja": "ま み む め も · まめ",
+   "ar": "ما، مي، مو، ميه، مو. まめ معناها فاصوليا",
+   "bytes": 9024
+  },
+  {
+   "line": 8,
+   "file": "alpha1-line008.mp3",
+   "sentence_id": "ja-alpha1-s08",
+   "ja": "や ゆ よ · やま",
+   "ar": "يا، يو، يو. やま معناها جبل",
+   "bytes": 10560
+  },
+  {
+   "line": 9,
+   "file": "alpha1-line009.mp3",
+   "sentence_id": "ja-alpha1-s09",
+   "ja": "ら り る れ ろ · そら",
+   "ar": "را، ري، رو، ريه، رو. そら معناها سما",
+   "bytes": 9600
+  },
+  {
+   "line": 10,
+   "file": "alpha1-line010.mp3",
+   "sentence_id": "ja-alpha1-s10",
+   "ja": "わ を ん · わたし",
+   "ar": "وا، أو، ن. わたし معناها أنا",
+   "bytes": 9600
+  },
+  {
+   "line": 11,
+   "file": "alpha1-line011.mp3",
+   "sentence_id": "ja-alpha1-s11",
+   "ja": "が ぎ ぐ げ ご · かぎ",
+   "ar": "بنقطتين فوق: غا، غي، غو، غيه، غو. かぎ معناها مفتاح",
+   "bytes": 10752
+  },
+  {
+   "line": 12,
+   "file": "alpha1-line012.mp3",
+   "sentence_id": "ja-alpha1-s12",
+   "ja": "ざ じ ず ぜ ぞ · みず",
+   "ar": "زا، جي، زو، زيه، زو. みず معناها مية",
+   "bytes": 9600
+  },
+  {
+   "line": 13,
+   "file": "alpha1-line013.mp3",
+   "sentence_id": "ja-alpha1-s13",
+   "ja": "だ ぢ づ で ど · くだもの",
+   "ar": "دا، جي، دزو، ديه، دو. くだもの معناها فاكهة",
+   "bytes": 12096
+  },
+  {
+   "line": 14,
+   "file": "alpha1-line014.mp3",
+   "sentence_id": "ja-alpha1-s14",
+   "ja": "ば び ぶ べ ぼ · えんぴつ",
+   "ar": "با، بي، بو، بيه، بو. えんぴつ معناها قلم رصاص",
+   "bytes": 12480
+  }
+ ]
+}
