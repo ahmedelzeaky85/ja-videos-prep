@@ -1,0 +1,48 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 5,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep02-line001.mp3",
+   "sentence_id": "ja-prep02-s01",
+   "ja": "きって",
+   "ar": "طابع بريد. وقفة قصيرة قبل て",
+   "bytes": 8640
+  },
+  {
+   "line": 2,
+   "file": "prep02-line002.mp3",
+   "sentence_id": "ja-prep02-s02",
+   "ja": "いっしょ",
+   "ar": "مع بعض. وقفة قبل し",
+   "bytes": 11136
+  },
+  {
+   "line": 3,
+   "file": "prep02-line003.mp3",
+   "sentence_id": "ja-prep02-s03",
+   "ja": "まっすぐ",
+   "ar": "على طول. وقفة قبل す",
+   "bytes": 10752
+  },
+  {
+   "line": 4,
+   "file": "prep02-line004.mp3",
+   "sentence_id": "ja-prep02-s04",
+   "ja": "けっこん",
+   "ar": "جواز. وقفة قبل こ",
+   "bytes": 9408
+  },
+  {
+   "line": 5,
+   "file": "prep02-line005.mp3",
+   "sentence_id": "ja-prep02-s05",
+   "ja": "はっきり",
+   "ar": "بوضوح. وقفة قبل き",
+   "bytes": 9024
+  }
+ ]
+}
