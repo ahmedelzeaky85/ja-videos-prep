@@ -1,0 +1,112 @@
+{
+ "level": "p",
+ "day": 7,
+ "count": 13,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep07-line001.mp3",
+   "sentence_id": "ja-prep07-s01",
+   "ja": "あか",
+   "ar": "أحمر",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "prep07-line002.mp3",
+   "sentence_id": "ja-prep07-s02",
+   "ja": "あお",
+   "ar": "أزرق",
+   "bytes": 12096
+  },
+  {
+   "line": 3,
+   "file": "prep07-line003.mp3",
+   "sentence_id": "ja-prep07-s03",
+   "ja": "きいろ",
+   "ar": "أصفر",
+   "bytes": 7296
+  },
+  {
+   "line": 4,
+   "file": "prep07-line004.mp3",
+   "sentence_id": "ja-prep07-s04",
+   "ja": "みどり",
+   "ar": "أخضر",
+   "bytes": 11136
+  },
+  {
+   "line": 5,
+   "file": "prep07-line005.mp3",
+   "sentence_id": "ja-prep07-s05",
+   "ja": "しろ",
+   "ar": "أبيض",
+   "bytes": 9024
+  },
+  {
+   "line": 6,
+   "file": "prep07-line006.mp3",
+   "sentence_id": "ja-prep07-s06",
+   "ja": "くろ",
+   "ar": "أسود",
+   "bytes": 6528
+  },
+  {
+   "line": 7,
+   "file": "prep07-line007.mp3",
+   "sentence_id": "ja-prep07-s07",
+   "ja": "げつようび",
+   "ar": "الاثنين",
+   "bytes": 11328
+  },
+  {
+   "line": 8,
+   "file": "prep07-line008.mp3",
+   "sentence_id": "ja-prep07-s08",
+   "ja": "かようび",
+   "ar": "التلات",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "prep07-line009.mp3",
+   "sentence_id": "ja-prep07-s09",
+   "ja": "すいようび",
+   "ar": "الأربع",
+   "bytes": 16896
+  },
+  {
+   "line": 10,
+   "file": "prep07-line010.mp3",
+   "sentence_id": "ja-prep07-s10",
+   "ja": "もくようび",
+   "ar": "الخميس",
+   "bytes": 11136
+  },
+  {
+   "line": 11,
+   "file": "prep07-line011.mp3",
+   "sentence_id": "ja-prep07-s11",
+   "ja": "きんようび",
+   "ar": "الجمعة",
+   "bytes": 10752
+  },
+  {
+   "line": 12,
+   "file": "prep07-line012.mp3",
+   "sentence_id": "ja-prep07-s12",
+   "ja": "どようび",
+   "ar": "السبت",
+   "bytes": 9024
+  },
+  {
+   "line": 13,
+   "file": "prep07-line013.mp3",
+   "sentence_id": "ja-prep07-s13",
+   "ja": "にちようび",
+   "ar": "الحد",
+   "bytes": 9600
+  }
+ ]
+}
