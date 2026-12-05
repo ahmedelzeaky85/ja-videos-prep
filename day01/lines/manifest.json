@@ -1,0 +1,64 @@
+{
+ "level": "p",
+ "day": 1,
+ "count": 7,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep01-line001.mp3",
+   "sentence_id": "ja-prep01-s01",
+   "ja": "おばあさん · おばさん",
+   "ar": "التطويل بيفرق المعنى. おばあさん جدة، و おばさん طنط",
+   "bytes": 9792
+  },
+  {
+   "line": 2,
+   "file": "prep01-line002.mp3",
+   "sentence_id": "ja-prep01-s02",
+   "ja": "おじいさん · おじさん",
+   "ar": "おじいさん جد، و おじさん عم",
+   "bytes": 9984
+  },
+  {
+   "line": 3,
+   "file": "prep01-line003.mp3",
+   "sentence_id": "ja-prep01-s03",
+   "ja": "せんせい",
+   "ar": "مدرس. المد بيتكتب بحركة い",
+   "bytes": 9216
+  },
+  {
+   "line": 4,
+   "file": "prep01-line004.mp3",
+   "sentence_id": "ja-prep01-s04",
+   "ja": "がっこう",
+   "ar": "مدرسة. المد بيتكتب بحركة う",
+   "bytes": 9792
+  },
+  {
+   "line": 5,
+   "file": "prep01-line005.mp3",
+   "sentence_id": "ja-prep01-s05",
+   "ja": "とうきょう",
+   "ar": "طوكيو. مدين في الكلمة",
+   "bytes": 6720
+  },
+  {
+   "line": 6,
+   "file": "prep01-line006.mp3",
+   "sentence_id": "ja-prep01-s06",
+   "ja": "ゆうき",
+   "ar": "شجاعة. المد في ゆう",
+   "bytes": 10368
+  },
+  {
+   "line": 7,
+   "file": "prep01-line007.mp3",
+   "sentence_id": "ja-prep01-s07",
+   "ja": "コーヒー",
+   "ar": "قهوة. في الكاتاكانا المد بيتكتب بشرطة ー",
+   "bytes": 8640
+  }
+ ]
+}
