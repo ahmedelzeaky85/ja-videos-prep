@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep08-line001.mp3",
+   "sentence_id": "ja-prep08-s01",
+   "ja": "こんにちは",
+   "ar": "أهلاً. تحية في النهار",
+   "bytes": 15360
+  },
+  {
+   "line": 2,
+   "file": "prep08-line002.mp3",
+   "sentence_id": "ja-prep08-s02",
+   "ja": "ありがとう",
+   "ar": "شكراً",
+   "bytes": 12096
+  },
+  {
+   "line": 3,
+   "file": "prep08-line003.mp3",
+   "sentence_id": "ja-prep08-s03",
+   "ja": "はい",
+   "ar": "أيوه",
+   "bytes": 11136
+  },
+  {
+   "line": 4,
+   "file": "prep08-line004.mp3",
+   "sentence_id": "ja-prep08-s04",
+   "ja": "いいえ",
+   "ar": "لأ",
+   "bytes": 11136
+  },
+  {
+   "line": 5,
+   "file": "prep08-line005.mp3",
+   "sentence_id": "ja-prep08-s05",
+   "ja": "すみません",
+   "ar": "لو سمحت أو آسف",
+   "bytes": 11520
+  },
+  {
+   "line": 6,
+   "file": "prep08-line006.mp3",
+   "sentence_id": "ja-prep08-s06",
+   "ja": "おねがいします",
+   "ar": "من فضلك",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "prep08-line007.mp3",
+   "sentence_id": "ja-prep08-s07",
+   "ja": "さようなら",
+   "ar": "مع السلامة",
+   "bytes": 13056
+  },
+  {
+   "line": 8,
+   "file": "prep08-line008.mp3",
+   "sentence_id": "ja-prep08-s08",
+   "ja": "おはよう",
+   "ar": "صباح الخير",
+   "bytes": 10368
+  },
+  {
+   "line": 9,
+   "file": "prep08-line009.mp3",
+   "sentence_id": "ja-prep08-s09",
+   "ja": "こんばんは",
+   "ar": "مساء الخير",
+   "bytes": 10944
+  },
+  {
+   "line": 10,
+   "file": "prep08-line010.mp3",
+   "sentence_id": "ja-prep08-s10",
+   "ja": "はじめまして",
+   "ar": "تشرفنا. أول مرة نتقابل",
+   "bytes": 13056
+  }
+ ]
+}
