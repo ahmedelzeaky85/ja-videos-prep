@@ -1,0 +1,56 @@
+{
+ "level": "p",
+ "day": 3,
+ "count": 6,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep03-line001.mp3",
+   "sentence_id": "ja-prep03-s01",
+   "ja": "日 · ひ · にち",
+   "ar": "شمس ويوم. 日曜日 يوم الحد",
+   "bytes": 9024
+  },
+  {
+   "line": 2,
+   "file": "prep03-line002.mp3",
+   "sentence_id": "ja-prep03-s02",
+   "ja": "人 · ひと · じん",
+   "ar": "إنسان. 日本人 يعني ياباني",
+   "bytes": 11904
+  },
+  {
+   "line": 3,
+   "file": "prep03-line003.mp3",
+   "sentence_id": "ja-prep03-s03",
+   "ja": "水 · みず · すい",
+   "ar": "مية. 水曜日 يوم الأربع",
+   "bytes": 13440
+  },
+  {
+   "line": 4,
+   "file": "prep03-line004.mp3",
+   "sentence_id": "ja-prep03-s04",
+   "ja": "山 · やま · さん",
+   "ar": "جبل. 富士山 جبل فوجي",
+   "bytes": 9024
+  },
+  {
+   "line": 5,
+   "file": "prep03-line005.mp3",
+   "sentence_id": "ja-prep03-s05",
+   "ja": "大 · おお · だい",
+   "ar": "كبير. 大学 جامعة",
+   "bytes": 11136
+  },
+  {
+   "line": 6,
+   "file": "prep03-line006.mp3",
+   "sentence_id": "ja-prep03-s06",
+   "ja": "学 · まな · がく",
+   "ar": "علم ودراسة. 学生 طالب",
+   "bytes": 11328
+  }
+ ]
+}
