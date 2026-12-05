@@ -1,0 +1,176 @@
+{
+ "level": "p",
+ "day": -1,
+ "count": 21,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "alpha2-line001.mp3",
+   "sentence_id": "ja-alpha2-s01",
+   "ja": "ア イ ウ エ オ · アイス",
+   "ar": "نفس الأصوات الخمسة بس بالكاتاكانا. アイス معناها آيس كريم",
+   "bytes": 11520
+  },
+  {
+   "line": 2,
+   "file": "alpha2-line002.mp3",
+   "sentence_id": "ja-alpha2-s02",
+   "ja": "カ キ ク ケ コ · ケーキ",
+   "ar": "كا، كي، كو، كيه، كو. ケーキ معناها كيكة",
+   "bytes": 9600
+  },
+  {
+   "line": 3,
+   "file": "alpha2-line003.mp3",
+   "sentence_id": "ja-alpha2-s03",
+   "ja": "サ シ ス セ ソ · スシ",
+   "ar": "سا، شي، سو، سيه، سو. スシ معناها سوشي",
+   "bytes": 9984
+  },
+  {
+   "line": 4,
+   "file": "alpha2-line004.mp3",
+   "sentence_id": "ja-alpha2-s04",
+   "ja": "タ チ ツ テ ト · タクシー",
+   "ar": "تا، تشي، تسو، تيه، تو. タクシー معناها تاكسي",
+   "bytes": 10752
+  },
+  {
+   "line": 5,
+   "file": "alpha2-line005.mp3",
+   "sentence_id": "ja-alpha2-s05",
+   "ja": "ナ ニ ヌ ネ ノ · ナイフ",
+   "ar": "نا، ني، نو، نيه، نو. ナイフ معناها سكينة",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "alpha2-line006.mp3",
+   "sentence_id": "ja-alpha2-s06",
+   "ja": "ハ ヒ フ ヘ ホ · ホテル",
+   "ar": "ها، هي، فو، هيه، هو. ホテル معناها فندق",
+   "bytes": 11136
+  },
+  {
+   "line": 7,
+   "file": "alpha2-line007.mp3",
+   "sentence_id": "ja-alpha2-s07",
+   "ja": "マ ミ ム メ モ · メモ",
+   "ar": "ما، مي، مو، ميه، مو. メモ معناها مذكرة",
+   "bytes": 8640
+  },
+  {
+   "line": 8,
+   "file": "alpha2-line008.mp3",
+   "sentence_id": "ja-alpha2-s08",
+   "ja": "ヤ ユ ヨ · ユーモア",
+   "ar": "يا، يو، يو. ユーモア معناها دعابة",
+   "bytes": 10752
+  },
+  {
+   "line": 9,
+   "file": "alpha2-line009.mp3",
+   "sentence_id": "ja-alpha2-s09",
+   "ja": "ラ リ ル レ ロ · ラーメン",
+   "ar": "را، ري، رو، ريه، رو. ラーメン معناها رامن",
+   "bytes": 10368
+  },
+  {
+   "line": 10,
+   "file": "alpha2-line010.mp3",
+   "sentence_id": "ja-alpha2-s10",
+   "ja": "ワ ヲ ン · ワイン",
+   "ar": "وا، أو، ن. ワイン معناها نبيت",
+   "bytes": 9600
+  },
+  {
+   "line": 11,
+   "file": "alpha2-line011.mp3",
+   "sentence_id": "ja-alpha2-s11",
+   "ja": "ガ ギ グ ゲ ゴ · ガス",
+   "ar": "بنقطتين: غا، غي، غو، غيه، غو. ガス معناها غاز",
+   "bytes": 9408
+  },
+  {
+   "line": 12,
+   "file": "alpha2-line012.mp3",
+   "sentence_id": "ja-alpha2-s12",
+   "ja": "ザ ジ ズ ゼ ゾ · ジーンズ",
+   "ar": "زا، جي، زو، زيه، زو. ジーンズ معناها جينز",
+   "bytes": 11328
+  },
+  {
+   "line": 13,
+   "file": "alpha2-line013.mp3",
+   "sentence_id": "ja-alpha2-s13",
+   "ja": "ダ ヂ ヅ デ ド · カード",
+   "ar": "دا، جي، دزو، ديه، دو. カード معناها كارت",
+   "bytes": 10176
+  },
+  {
+   "line": 14,
+   "file": "alpha2-line014.mp3",
+   "sentence_id": "ja-alpha2-s14",
+   "ja": "バ ビ ブ ベ ボ · バス",
+   "ar": "با، بي، بو، بيه، بو. バス معناها أتوبيس",
+   "bytes": 9408
+  },
+  {
+   "line": 15,
+   "file": "alpha2-line015.mp3",
+   "sentence_id": "ja-alpha2-s15",
+   "ja": "パ ピ プ ペ ポ · パン",
+   "ar": "باء مهموسة: با، بي، بو، بيه، بو. パン معناها عيش",
+   "bytes": 9216
+  },
+  {
+   "line": 16,
+   "file": "alpha2-line016.mp3",
+   "sentence_id": "ja-alpha2-s16",
+   "ja": "ャ ュ ョ · キャベツ",
+   "ar": "ياء صغيرة بتدخل مع الحرف اللي قبلها في مقطع واحد. キャベツ معناها كرنب",
+   "bytes": 10368
+  },
+  {
+   "line": 17,
+   "file": "alpha2-line017.mp3",
+   "sentence_id": "ja-alpha2-s17",
+   "ja": "ー · コーヒー",
+   "ar": "الشرطة بتطوّل الحركة اللي قبلها. コーヒー معناها قهوة",
+   "bytes": 13248
+  },
+  {
+   "line": 18,
+   "file": "alpha2-line018.mp3",
+   "sentence_id": "ja-alpha2-s18",
+   "ja": "ッ · チケット",
+   "ar": "التاء الصغيرة بتعمل وقفة قصيرة قبل الحرف. チケット معناها تذكرة",
+   "bytes": 11904
+  },
+  {
+   "line": 19,
+   "file": "alpha2-line019.mp3",
+   "sentence_id": "ja-alpha2-s19",
+   "ja": "ァ ィ ゥ ェ ォ · フォーク",
+   "ar": "حركات صغيرة بتستخدم مع الأصوات الأجنبية. フォーク معناها شوكة",
+   "bytes": 11136
+  },
+  {
+   "line": 20,
+   "file": "alpha2-line020.mp3",
+   "sentence_id": "ja-alpha2-s20",
+   "ja": "ヴ · ヴァイオリン",
+   "ar": "حرف جديد بيمثل صوت v. ヴァイオリン معناها كمان",
+   "bytes": 13056
+  },
+  {
+   "line": 21,
+   "file": "alpha2-line021.mp3",
+   "sentence_id": "ja-alpha2-s21",
+   "ja": "パーティー",
+   "ar": "كلمة كاملة فيها الشرطة والحركة الصغيرة. معناها حفلة",
+   "bytes": 10752
+  }
+ ]
+}
